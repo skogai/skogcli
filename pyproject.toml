@@ -26,6 +26,10 @@ skogcli = "skogcli:main"
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
+# Non-Python files are left out of the wheel unless listed here.
+[tool.setuptools.package-data]
+skogcli = ["data/*.json", "data/templates/**/*.sh"]
+
 [dependency-groups]
 dev = [
   "bandit>=1.8.6",
