@@ -1,13 +1,13 @@
 [project]
 name = "skogcli"
-version = "0.0.3"
+version = "0.0.4"
 description = "CLI tool for the SkogAI-project"
 readme = "README.md"
 authors = [{ name = "Emil Skogsund", email = "emil@skogsund.se" }]
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
   "black>=25.1.0",
-  "click<8.2.0",
+  "click<8.5.2",
   "litellm>=1.72.6",
   "pip>=25.1.1",
   "pre-commit>=4.2.0",
