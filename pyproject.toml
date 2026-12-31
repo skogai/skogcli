@@ -1,6 +1,6 @@
 [project]
 name = "skogcli"
-version = "0.0.4"
+version = "0.0.5"
 description = "CLI tool for the SkogAI-project"
 readme = "README.md"
 authors = [{ name = "Emil Skogsund", email = "emil@skogsund.se" }]
